@@ -1,0 +1,100 @@
+@charset "utf-8";
+.content .contact-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 100px;
+}
+.content .contact-content {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 50px 30px;
+    box-shadow: 3px 3px 10px 1px rgba(0,0,0,.2);
+    display: flex;
+    flex-wrap: wrap;
+}
+.content .contact-content > div {
+    flex-basis: 100%;
+}
+
+.content .contact-content .title {
+    padding-top: 1em;
+    margin-bottom: 0.5em;
+    letter-spacing: -1px;   
+}
+.content .contact-content .title p {}
+
+.content .contact-content .sns {
+    margin: 50px 0;
+}
+.content .contact-content .sns ul {
+    display: flex;
+    justify-content: space-between;
+}
+.content .contact-content .sns ul li {
+    flex-basis: 20%;
+    height: 50px;
+    text-align:center;
+}
+.content .contact-content .sns ul li a {}
+.content .contact-content .sns ul li a i {
+    font-size: 50px;
+}
+.content .contact-content .sns ul li a img {
+    width: 50px;
+    height: 50px;
+}
+
+.content .contact-content .txt {
+    font-size: 1.2em;
+    text-align:center;
+}
+.content .contact-content .txt p {}
+.footer {
+    position: relative;
+}
+@media screen and (max-width: 1240px){
+    .content .contact-wrap {
+        width: 96%;
+    }
+    .content .contact-content .title {
+        font-size: 1.5em;
+        padding-top: 0.5em;
+        margin-bottom: 0.3em;
+   
+    }
+    .content .contact-content .txt {
+        font-size: 1.1em;       
+    }
+    .content .contact-content .sns {
+        margin: 20px 0;
+    }
+    .content .contact-content .sns ul li a i {
+        font-size: 45px;
+    }
+    .content .contact-content .sns ul li a img {
+        width: 45px;
+        height: 45px;
+    }
+}
+@media screen and (max-width: 640px){
+    .content .contact-content .title {
+        font-size: 1.1em; 
+        padding-top: 0;
+        margin-bottom: 0.2em;       
+   
+    }
+    .content .contact-content .txt {
+        font-size: 0.8em;       
+    }
+    .content .contact-content .sns {
+        margin: 15px 0;
+    }
+    .content .contact-content .sns ul li a i {
+        font-size: 36px;
+    }
+    .content .contact-content .sns ul li a img {
+        width: 36px;
+        height: 36px;
+    }
+}

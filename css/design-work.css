@@ -1,0 +1,104 @@
+@charset "utf-8";
+
+.content .work-wrap {
+    display: grid;
+    max-width: 1200px;
+    margin: 0 auto;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+    justify-content: space-between;
+    padding-bottom: 100px;
+}
+.content .work-content {}
+.content .work-content .work-img {
+    width: 100%;
+    overflow:hidden;
+}
+.content .work-content .work-img a {
+    display: block;
+}
+.content .work-content .work-img a img{
+    width: 100%;
+    vertical-align: top;
+    transition: transform 0.5s;
+}
+.content .work-content:hover .work-img a img {
+    transform: scale(1.1);
+}
+.content .work-content .work-desc {}
+.content .work-content .work-desc p {
+    text-align: center;
+    font-size: 1em;
+    padding: 10px 30px;
+}
+.content .work-content .work-desc p:first-child {
+    font-size: 1.3em;
+    font-weight: 500;
+    padding: 20px 30px 10px;
+}
+
+/* modal */
+.window-content {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999;
+    width: 80%;
+    height: 100%;
+    overflow-y:scroll;
+    display: none;
+}
+.window-content-close {
+    position: fixed;
+    top: 20px;
+    right: 13%;
+    z-index: 1000;
+    font-size: 3vw;
+    cursor:pointer;
+    display:none;
+}
+.window-content img {
+    width: 100%;
+}
+.footer {
+    position: relative;
+}
+/* 반응형 */
+@media screen and (max-width: 1240px) {    
+    .content .work-wrap { 
+        width: 96%;      
+        grid-template-columns: repeat(2,1fr);        
+    }
+    /* modal */
+    .window-content {   
+        width: 90%;       
+    }
+    .window-content-close {       
+        right: 8%;        
+        font-size: 4.5vw;       
+    }
+}
+@media screen and (max-width: 640px) {
+    .content .work-wrap {       
+        grid-template-columns: repeat(auto-fill,99%);        
+    }
+    .window-content {   
+        width: 100%;       
+    }
+    .window-content-close {       
+        right: 20px;        
+        font-size: 7.5vw;       
+    }
+    .content .work-content .work-desc p {       
+        font-size: 0.8em;
+        padding: 3px 15px;
+    }
+    .content .work-content .work-desc p:first-child {
+        font-size: 1.1em;
+        font-weight: 500;
+        padding: 15px 15px 5px;
+    }
+
+}

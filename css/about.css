@@ -1,0 +1,108 @@
+@charset "utf-8";
+.content .about-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 100px;
+}
+.content .about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #fff;
+    padding: 50px 30px 100px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+/* profile-pic(left) */
+.content .profile-pic {
+    flex-basis: 35%;
+    text-align: center;
+}
+.content .profile-img {}
+.content .profile-img img {}
+.content .profile-pic .profile-desc {
+    padding-top: 25px;
+}
+.content .profile-pic .profile-desc p {
+    margin-bottom: 0.5em;
+    letter-spacing: -1px;
+}
+/* profile-txt(right) */
+.content .profile-txt {
+    flex-basis: 65%;
+}
+.content .profile-txt > div {
+    margin-bottom: 1.5em;
+}
+.content .profile-txt > div h3 {
+    margin-bottom: 1em;
+}
+.content .profile-txt > div p {
+    letter-spacing: -1px;
+}
+.content .profile-txt .profile-mind p span {
+    font-weight: bold;
+}
+.content .profile-txt .profile-skill {}
+.content .profile-txt .profile-skill .progress-area {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.content .profile-txt .profile-skill .progress-area .progress {
+    position: relative;   
+    flex-basis: 48%;
+    margin-bottom: 1em;
+ }
+
+.footer {
+    position: relative;
+}
+/* 반응형 */
+@media screen and (max-width: 1240px) {
+    .content .about-wrap {
+        width: 96%;
+    }
+    /* profile-pic(left) */
+    .content .profile-pic {
+        flex-basis: 100%;
+        display: flex;        
+    }
+    .content .profile-img {
+        flex-basis: 40%;
+    }
+    .content .profile-img img {
+        width: 100%;
+    }
+    .content .profile-pic .profile-desc {
+        flex-basis: 60%;
+    }
+    /* profile-txt(right) */
+    .content .profile-txt {
+        flex-basis: 100%;
+        display:flex;
+        flex-wrap: wrap;
+        column-gap: 20px;
+        margin-top: 30px;
+    }   
+    .content .profile-txt > div {
+        flex-basis: 48%;
+    }
+}
+@media screen and (max-width: 640px) {
+    .content .about-wrap {       
+        padding-bottom: 50px;
+    }
+    .content .about-content {      
+        padding: 50px 30px 50px;        
+    }
+    .content .profile-pic,
+    .content .profile-txt {
+        display: block;     
+    }
+    .content .profile-txt > div h3 {
+        text-align:center;
+    }
+    
+}
